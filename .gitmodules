@@ -1,0 +1,18 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/IS2-Melodia/api-gateway.git
+[submodule "melodia-API"]
+	path = melodia-API
+	url = https://github.com/IS2-Melodia/melodia-API.git
+[submodule "auth"]
+	path = auth
+	url = https://github.com/IS2-Melodia/auth.git
+[submodule "backoffice"]
+	path = backoffice
+	url = https://github.com/IS2-Melodia/backoffice.git
+[submodule "mobile"]
+	path = mobile
+	url = https://github.com/IS2-Melodia/mobile.git
+[submodule "metrics-service"]
+	path = metrics-service
+	url = https://github.com/IS2-Melodia/metrics-service.git
